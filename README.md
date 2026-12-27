@@ -1,21 +1,24 @@
 # 1cfdump
 
-IL2CPP dump archive.
+IL2CPP dump archive — CounterFlame 1.5.1.
 
 ## Contents
 
-The full dump is stored in `1cfdump.zip` (20,659,005 bytes) because several
-extracted files exceed GitHub's web-upload limit and the archive contains
-binary assemblies.
+The full dump is stored in `1cfdump-1.5.1.zip` (23,128,127 bytes) because
+several extracted files exceed GitHub's web-upload limit and the archive
+contains binary assemblies.
 
-Extracted, the archive contains 77 files (196,548,568 bytes), including:
+Extracted, the archive contains 82 files (205,183,331 bytes) under
+`dump-1.5.1/`, including:
 
 - `dump.cs`
 - `il2cpp.h`
 - `script.json`
 - `stringliteral.json`
+- `catalog.json`
 - `global-metadata.dat`
 - `DummyDll/` — dummy assemblies
+- `INDEX.md`, `maps.txt`, `SHA256SUMS`
 
 ## Native libraries
 
@@ -31,10 +34,10 @@ because `libil2cpp.so` alone exceeds GitHub's web-upload limit. Extract with
 
 ## Integrity
 
-SHA-256 of `1cfdump.zip`:
+SHA-256 of `1cfdump-1.5.1.zip`:
 
 ```text
-a89385768afe5f5a1d72d47089eb98fdb63dacdacdff53ef935e5ffaf5f43fd7
+eec6e93b0bb26fedde17c76d8dfadd99bdf5bd113d0abed742e783ab50717360
 ```
 
 SHA-256 of `libs.tar.xz`:
