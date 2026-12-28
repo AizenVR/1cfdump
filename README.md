@@ -22,15 +22,15 @@ Extracted, the archive contains 82 files (205,183,331 bytes) under
 
 ## Native libraries
 
-The ARM64 native libraries are stored in `libs.tar.xz` (20,585,772 bytes)
+The ARM64 native libraries are stored in `libs.tar.xz` (20,886,504 bytes)
 because `libil2cpp.so` alone exceeds GitHub's web-upload limit. Extract with
 `tar -xJf libs.tar.xz`. Contents:
 
 | File | Size (bytes) | SHA-256 |
 | --- | ---: | --- |
-| `libs/libil2cpp.so` | 68,659,208 | `cf7e9d2be7ede817d2b2214f23a27067a3595cd2f22e4069225d17819510eef1` |
+| `libs/libil2cpp.so` | 69,896,768 | `e14be63ef1ab86a3a96c93e8da8818eb004a33a7e4f3f90c49d95ab8f8120e21` |
 | `libs/libmain.so` | 6,082,312 | `ca272e3b692521095254eb9bed12087ab27cfad69cc1e9e31695607e0974db37` |
-| `libs/libunity.so` | 18,531,664 | `308fa96a27f57a12304de90bcd9bbaa275b1523634f2e4ecec7a17b301fd6c0f` |
+| `libs/libunity.so` | 18,507,088 | `8aca04cb908edc288d8b7eb332e317d57324ac3baff5e74d5e402afb869bfc5b` |
 
 ## Integrity
 
@@ -43,5 +43,5 @@ eec6e93b0bb26fedde17c76d8dfadd99bdf5bd113d0abed742e783ab50717360
 SHA-256 of `libs.tar.xz`:
 
 ```text
-342052dd91e7fde5ecee56d3059f02baba60730eb0e26f10d0d1ac87d5a63a4e
+7befde766d26452795acd9a2f1428a26171a45fdae089ce5cdd9f3a57301b3ac
 ```
